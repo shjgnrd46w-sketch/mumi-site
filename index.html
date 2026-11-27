@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MU.MI - реконструкция волос</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600&family=Italiana&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Анимации: заставка, полоса прокрутки, переход между разделами -->
+<div class="loader" id="loader"><div class="loader-logo">MU.MI</div></div>
+<div class="progress" id="progress"></div>
+<div class="wipe" id="wipe"></div>
+
+<nav id="nav">
+  <a class="logo" href="#top">MU.MI</a>
+  <div class="menu">
+    <a href="#about">Обо мне</a><a href="#services">Услуги</a><a href="#works">Работы</a><a href="#reviews">Отзывы</a>
+    <a class="btn sm" href="#" data-book>Записаться</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <svg class="strands" id="strandsBox" viewBox="0 0 1200 800" preserveAspectRatio="none" aria-hidden="true"><g id="strands"></g></svg>
+  <div class="hero-in" id="heroIn">
+    <h1 id="title">Волосы, которые снова живут</h1>
+    <p>Кератин, ботокс и восстановление. Бережно возвращаю волосам гладкость, блеск и силу.</p>
+    <div class="cta">
+      <a class="btn" href="#" data-book>Записаться на приём</a>
+      <a class="btn ghost" href="#works">Смотреть работы</a>
+    </div>
+  </div>
+  <div class="scroll" aria-hidden="true"></div>
+</header>
+
+<div class="marquee" aria-hidden="true">
+  <div class="track" id="track">
+    <span>Кератин</span><span>Ботокс</span><span>Холодное восстановление</span><span>Горячее восстановление</span><span>Полировка волос</span><span>Пилинг кожи головы</span>
+  </div>
+</div>
+
+<section id="about">
+  <div class="about">
+    <div class="photo rv">
+      <!-- Фото мастера: замените файл images/master.jpg -->
+      <img src="images/master.jpg" alt="Мастер MU.MI">
+    </div>
+    <div class="rv">
+      <h2>Привет, я мастер MU.MI</h2>
+      <p class="lead" style="margin-bottom:0">Занимаюсь кератиновым выпрямлением, ботоксом, холодным и горячим восстановлением, полировкой волос и пилингом кожи головы. Подбираю состав под ваши волосы и работаю аккуратно, чтобы результат радовал месяцами.</p>
+      <div class="facts">
+        <div><b data-count="105" data-plus>0</b><small>довольных клиентов</small></div>
+        <div><b data-count="2">0</b><small> года опыта</small></div>
+        <div><b data-count="7">0</b><small>дней в неделю</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="band" id="services"><section>
+  <!-- Раскладка как в примере: sidebar 25% + content 75% -->
+  <div class="container">
+    <aside class="sidebar rv">
+      <h2>Услуги и цены</h2>
+      <p class="lead">Нажмите на цену, выберите дату и время. Запись откроется в Telegram.</p>
+      <div class="hours"><h4>График работы</h4><ul id="hours"></ul></div>
+    </aside>
+    <div class="content" id="list"></div>
+  </div>
+</section></div>
+
+<section id="works">
+  <div class="rv"><h2>Примеры работ</h2><p class="lead">Результаты моих клиентов. Нажмите на фото, чтобы увеличить.</p></div>
+  <!-- Фото работ: замените файлы images/work1.jpg ... work6.jpg -->
+  <div class="gal" id="gal">
+    <figure class="rv"><img src="images/work1.jpg" alt="Пример работы 1" loading="lazy"></figure>
+    <figure class="rv"><img src="images/work2.jpg" alt="Пример работы 2" loading="lazy"></figure>
+    <figure class="rv"><img src="images/work3.jpg" alt="Пример работы 3" loading="lazy"></figure>
+    <figure class="rv"><img src="images/work4.jpg" alt="Пример работы 4" loading="lazy"></figure>
+    <figure class="rv"><img src="images/work5.jpg" alt="Пример работы 5" loading="lazy"></figure>
+    <figure class="rv"><img src="images/work6.jpg" alt="Пример работы 6" loading="lazy"></figure>
+  </div>
+</section>
+
+<section id="video">
+  <div class="vwrap">
+    <div class="rv">
+      <h2>Результат в движении</h2>
+      <p class="lead">Посмотрите, как выглядят волосы после процедуры: зеркальный блеск и гладкость.</p>
+      <a class="btn" href="#" data-book>Хочу так же</a>
+    </div>
+    <!-- Видео: замените файл media/video.mp4 и обложку media/poster.jpg -->
+    <div class="video rv" id="vbox">
+      <video id="vid" src="media/video.mp4" poster="media/poster.jpg" playsinline preload="metadata" loop></video>
+      <button class="play" id="play" aria-label="Смотреть видео"><svg width="26" height="26" viewBox="0 0 24 24" fill="#4a382c"><path d="M7 4v16l13-8z"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="rv">
+    <h2>Отзывы клиентов</h2>
+    <div class="score"><b>5/5</b><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+  </div>
+  <!-- Замените тексты на реальные отзывы ваших клиентов -->
+  <div class="revs">
+    <article class="rev rv"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><h4>Самира</h4><small>Кератин</small><p>Волосы стали гладкими и блестящими. Мастер работает быстро и аккуратно, результатом очень довольна.</p></article>
+    <article class="rev rv"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><h4>Сайка</h4><small>Ботокс для волос</small><p>Мастер своего дела. Волосы мягкие, послушные и живые. Приду ещё.</p></article>
+    <article class="rev rv"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><h4>Нуля</h4><small>Горячее восстановление</small><p>Очень приятная атмосфера, волосы после процедуры просто шикарные.</p></article>
+  </div>
+  <div class="more rv"><a class="btn ghost" id="tgReviews" href="https://t.me/baluitesss" target="_blank" rel="noopener">Все отзывы в Telegram</a></div>
+</section>
+
+<div class="book rv" id="contact">
+  <h2>Готовы к гладким волосам?</h2>
+  <p>Выберите услугу, дату и время. Заявка откроется в Telegram, и я подтвержу запись.</p>
+  <a class="btn" href="#" data-book>Записаться в Telegram</a>
+</div>
+
+<footer>
+  <div class="foot">
+    <div>
+      <a class="brand" href="#top">MU.MI</a>
+      <p>Реконструкция волос: кератин, ботокс и восстановление. Гладкость, блеск и сила в каждой пряди.</p>
+    </div>
+    <div>
+      <h4>Разделы</h4>
+      <ul><li><a href="#about">Обо мне</a></li><li><a href="#services">Услуги и цены</a></li><li><a href="#works">Примеры работ</a></li><li><a href="#reviews">Отзывы</a></li></ul>
+    </div>
+    <div>
+      <h4>Контакты и график</h4>
+      <ul>
+        <li><a href="#" id="ftTg" target="_blank" rel="noopener">Telegram</a></li>
+        <li><a href="#" id="ftCh" target="_blank" rel="noopener">Канал с отзывами</a></li>
+        <li>Адрес: чапаева 51а</li>
+      </ul>
+      <ul class="fh" id="ftHours"></ul>
+    </div>
+  </div>
+  <div class="copy"><span>&copy; 2026 MU.MI. Все права защищены</span><a href="#top">Наверх</a></div>
+</footer>
+
+<!-- Окно записи -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Запись на приём">
+  <form class="sheet" id="form" onsubmit="return false">
+    <button type="button" class="x" id="close" aria-label="Закрыть">&times;</button>
+    <h3>Запись на приём</h3>
+    <p>Выберите дату и время. После нажатия откроется Telegram с готовым сообщением.</p>
+    <label for="f-name">Ваше имя</label><input id="f-name" placeholder="Например, Алина" required>
+    <label for="f-srv">Услуга</label><select id="f-srv"></select>
+    <label>Дата</label><div class="chips" id="days"></div>
+    <label>Время</label><div class="chips slots" id="slots"></div>
+    <button class="btn" id="send">Забронировать в Telegram</button>
+  </form>
+</div>
+<div class="modal lb" id="lb"><img id="lbimg" alt=""></div>
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
